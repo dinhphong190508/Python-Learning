@@ -41,3 +41,53 @@ def loc_so_dac_biet(ds):
 nums = [1, 2, 11, 13, 17, 19, 23, 29, 31, 37, 41]
 print(loc_so_dac_biet(nums))
 
+
+#kethop
+giao_dich = [
+    ("Ban phim", 2, 500000),
+    ("Chuot", 5, 200000),
+    ("Ban phim", 1, 500000),
+    ("Tai nghe", 3, 350000),
+    ("Chuot", 2, 200000),
+    ("Man hinh", 1, 3000000)
+]
+dic_doanhthu={}
+for i in giao_dich:
+    ten_sanpham=i[0]
+    so_luong=i[1]
+    don_gia=i[2]
+    thanh_tien=so_luong*don_gia
+
+    if ten_sanpham in dic_doanhthu:
+        dic_doanhthu[ten_sanpham]+=thanh_tien
+    else:
+        dic_doanhthu[ten_sanpham]=thanh_tien #tạo key là ten_sanpham và gia trị là thanh_tien
+doanhthu_max=max(dic_doanhthu.values())
+for x,y in dic_doanhthu.items():
+    if y==doanhthu_max:
+        print(f"san phẩm có doanh thu cao nhất là : {x} với doanh thu là: {y}")
+ds_gia=list(dic_doanhthu.values())
+#ds_gia.sort(reverse=True)
+#print(ds_gia)
+print(sorted(ds_gia,reverse=True))
+
+#không dùng hàm có sẵn , dùng vòng lặp for để sắp xếp chọn,không dùng cả hàm len
+n=0
+for m in ds_gia:
+    n+=1
+
+for i in range(n-1):
+    for j in range(i+1,n):
+        if ds_gia[i]<ds_gia[j]:
+            tam=ds_gia[i]
+            ds_gia[i]=ds_gia[j]
+            ds_gia[j]=tam
+for x in ds_gia:
+    print(x,end=" ")
+
+
+
+
+
+
+
