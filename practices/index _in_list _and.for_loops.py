@@ -33,12 +33,12 @@ for x,y in enumerate(range(n)):
 for a,b in enumerate(bang_diem):
     dem=0
     for m in b:
-        if m > 9.0:
+        if m >= 9.0:
             dem+=1
     print(f"Tổ{a+1}: có {dem} học sinh đạt điểm trên 9.0")
 for c,d in enumerate(bang_diem):
     for k,diem in enumerate(d):
-        if diem > 9.0:
+        if diem >= 9.0:
             print(f"học sinh thứ {k+1} của tổ {c+1} đạt Giỏi")
 
 
