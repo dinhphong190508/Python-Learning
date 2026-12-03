@@ -3,7 +3,7 @@
 
 
 #dùng extend nó sẽ tự động tách các phần tử trong list mới rồi cho vào list cũ chứ không cho thành cặp
-n=int(input())
+'''n=int(input())
 if n==0:
     print([])
 else:
@@ -21,8 +21,24 @@ else:
             dem=1
     #chú ý còn phần tử cuối cùng vì vòng lặp dừng khi gặp nó
     ds.append([gia_tri_hien_tai,dem]) #lưu phần tử cuối
-    print(ds)
+    print(ds)'''
 
+n=int(input())
+if n==0:
+    print([])
+else:
+    a=list(map(int,input().split()))
+    ds=[]
+    i=0
+
+    while i<n:
+        gia_tri=a[i]
+        dem=0
+        while i<n and a[i]==gia_tri:
+            dem+=1
+            i+=1
+        ds.append([gia_tri,dem])
+print(ds)
 
 
 
