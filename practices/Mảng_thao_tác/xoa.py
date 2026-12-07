@@ -14,3 +14,5 @@ while i < len(a):
     else:i+=1
 for m in a:                         
     print(m,end=" ")
+if len(a)==0:
+    print("EMPTY")

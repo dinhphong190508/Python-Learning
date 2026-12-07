@@ -24,11 +24,10 @@ else:
     print(ds)'''
 
 n=int(input())
-if n==0:
-    print([])
-else:
+ds=[]
+if n!=0:
     a=list(map(int,input().split()))
-    ds=[]
+    
     i=0
 
     while i<n:
@@ -38,7 +37,9 @@ else:
             dem+=1
             i+=1
         ds.append([gia_tri,dem])
-print(ds)
+    print(ds) 
+else:print(ds)
+
 
 
 
